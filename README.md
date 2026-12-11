@@ -2,6 +2,14 @@
 
 **Find your next ride. Experience the drive.**
 
+![React](https://img.shields.io/badge/React-2026-blue?style=for-the-badge&logo=react)
+
+![Vite](https://img.shields.io/badge/Vite-Build%20Tool-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6%2B-yellow?style=for-the-badge&logo=javascript&logoColor=black)
+
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-Styling-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+
 V-Store is a modern automotive marketplace built with React, designed to provide users with a seamless platform to explore, discover, and browse cars and bikes.
 
 The project focuses on a premium showroom-inspired user interface, reusable React components, dynamic vehicle listings, and a smooth browsing experience.
@@ -27,15 +35,15 @@ Whether you're looking for a performance bike or a comfortable car, V-Store make
 
 ## 🛠️ Tech Stack
 
-| Technology | Purpose |
-|---|---|
-| React.js | Frontend library |
-| Vite | Development environment and build tool |
-| Tailwind CSS | Styling and responsive layouts |
-| React Router DOM | Client-side routing |
-| JavaScript | Application logic |
-| JSON Server | Mock backend and data management |
-| Git & GitHub | Version control |
+| Technology       | Purpose                                |
+| ---------------- | -------------------------------------- |
+| React.js         | Frontend library                       |
+| Vite             | Development environment and build tool |
+| Tailwind CSS     | Styling and responsive layouts         |
+| React Router DOM | Client-side routing                    |
+| JavaScript       | Application logic                      |
+| JSON Server      | Mock backend and data management       |
+| Git & GitHub     | Version control                        |
 
 ## 📁 Project Structure
 
@@ -70,7 +78,7 @@ V-Store/
 └── README.md
 ```
 
-*Note: The structure above is illustrative. Update it as your project evolves.*
+_Note: The structure above is illustrative. Update it as your project evolves._
 
 ## ⚙️ Getting Started
 
@@ -114,11 +122,11 @@ Check your API endpoint and port configuration against your application.
 
 ## 🌐 Application Routes
 
-| Route | Description |
-|---|---|
-| `/` | Homepage |
+| Route          | Description                |
+| -------------- | -------------------------- |
+| `/`            | Homepage                   |
 | `/product/:id` | Individual vehicle details |
-| `/cart` | Shopping cart |
+| `/cart`        | Shopping cart              |
 
 ## 🎯 Project Goals
 
@@ -151,4 +159,4 @@ Frontend Developer | React.js Enthusiast
 
 ---
 
-*V-Store — Your next ride is just a click away.* 🏁
+_V-Store — Your next ride is just a click away._ 🏁
