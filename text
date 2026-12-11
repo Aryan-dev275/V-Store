@@ -1,0 +1,18 @@
+          {/* <button
+            onClick={() => handleFilterChange("all")}
+            className={`px-4 py-1 rounded-3xl cursor-pointer ${filter === "all" ? "bg-orange-400 text-white" : "text-gray-200"}`}
+          >
+            All Vehicles
+          </button>
+          <button
+            onClick={() => handleFilterChange("car")}
+            className={`px-4 py-1 rounded-3xl cursor-pointer  ${filter === "car" ? "bg-orange-400 text-white" : "text-gray-200"}`}
+          >
+            Cars
+          </button>
+          <button
+            onClick={() => handleFilterChange("bike")}
+            className={`px-4 py-1 rounded-3xl cursor-pointer ${filter === "bike" ? "bg-orange-400 text-white" : "text-gray-200"}`}
+          >
+            Bikes
+          </button> */}
