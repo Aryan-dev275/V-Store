@@ -2,14 +2,12 @@
 
 **Find your next ride. Experience the drive.**
 
-![React](https://img.shields.io/badge/React-2026-blue?style=for-the-badge&logo=react)
-
-![Vite](https://img.shields.io/badge/Vite-Build%20Tool-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-
-![JavaScript](https://img.shields.io/badge/JavaScript-ES6%2B-yellow?style=for-the-badge&logo=javascript&logoColor=black)
-
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-Styling-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
+<p align="left">
+  <img src="https://img.shields.io/badge/React-2026-blue?style=for-the-badge&logo=react" />
+  <img src="https://img.shields.io/badge/Vite-Build%20Tool-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-ES6%2B-yellow?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-Styling-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+</p>
 V-Store is a modern automotive marketplace built with React, designed to provide users with a seamless platform to explore, discover, and browse cars and bikes.
 
 The project focuses on a premium showroom-inspired user interface, reusable React components, dynamic vehicle listings, and a smooth browsing experience.
